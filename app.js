@@ -15,22 +15,22 @@ let input_index = document.querySelector(".input_index_cat");
 let input_nam = document.querySelector(".ten-nam");
 let input_nu = document.querySelector(".ten-nu");
 input_nam.addEventListener("mouseenter", () => {
-      input_nam.classList.toggle("vien-doi-1");
+  input_nam.classList.toggle("vien-doi-1");
 });
 input_nam.addEventListener("mouseleave", () => {
-      input_nam.classList.toggle("vien-doi-1");
+  input_nam.classList.toggle("vien-doi-1");
 });
 input_nu.addEventListener("mouseenter", () => {
-      input_nu.classList.toggle("vien-doi-2");
+  input_nu.classList.toggle("vien-doi-2");
 });
 input_nu.addEventListener("mouseleave", () => {
-      input_nu.classList.toggle("vien-doi-2");
+  input_nu.classList.toggle("vien-doi-2");
 });
 input_nam.addEventListener("focus", () => {
-      input_nam.classList.toggle("font-doi-1");
+  input_nam.classList.toggle("font-doi-1");
 });
 input_nu.addEventListener("focus", () => {
-      input_nu.classList.toggle("font-doi-2");
+  input_nu.classList.toggle("font-doi-2");
 });
 // Add sự kiện cho các Button:
 btn1.addEventListener("click", () => {
@@ -68,17 +68,22 @@ btn_start_slice.addEventListener("click", () => {
   result.innerHTML = String(chuoi_nhan_duoc);
 });
 btn5.addEventListener("click", () => {
-    // result1 (form chính), result11 (form phụ), result111 (form phụ 1)
-    // result1.classList.toggle("none_Show");
-    // result11.classList.toggle("none_Show");
-    if (result111.classList.contains("none_Show") === true) {
-        // form phụ 1 đang ẩn ---> phải làm cho no hiện lên và 2 form kia ẩn:
-        result111.classList.toggle("none_Show");
-        result11.classList.add("none_Show");
-        result1.classList.add("none_Show");
-    } else {
-        result111.classList.add("none_Show");
-        result11.classList.add("none_Show");
-        result1.classList.remove("none_Show");
-    }
+  if (result111.classList.contains("none_Show") === true) {
+    result111.classList.toggle("none_Show");
+    result11.classList.add("none_Show");
+    result1.classList.add("none_Show");
+  } else {
+    result111.classList.add("none_Show");
+    result11.classList.add("none_Show");
+    result1.classList.remove("none_Show");
+  }
+});
+let quanLi_btns = document.querySelectorAll(".container_2_c button");
+quanLi_btns.forEach((btn) => {
+  btn.addEventListener("mouseenter", () => {
+    btn.classList.toggle("thay-doi-vien-btns");
+  });
+  btn.addEventListener("mouseleave", () => {
+    btn.classList.toggle("thay-doi-vien-btns");
+  });
 });
