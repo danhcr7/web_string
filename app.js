@@ -11,6 +11,27 @@ let result11 = document.querySelector("#form_phu");
 let result111 = document.querySelector("#form_phu_1");
 let btn_start_slice = document.querySelector(".btn-start-slice");
 let input_index = document.querySelector(".input_index_cat");
+// Tạo ra 2 biến quản lí 2 ô input .ten-nam, .ten-nu
+let input_nam = document.querySelector(".ten-nam");
+let input_nu = document.querySelector(".ten-nu");
+input_nam.addEventListener("mouseenter", () => {
+      input_nam.classList.toggle("vien-doi-1");
+});
+input_nam.addEventListener("mouseleave", () => {
+      input_nam.classList.toggle("vien-doi-1");
+});
+input_nu.addEventListener("mouseenter", () => {
+      input_nu.classList.toggle("vien-doi-2");
+});
+input_nu.addEventListener("mouseleave", () => {
+      input_nu.classList.toggle("vien-doi-2");
+});
+input_nam.addEventListener("focus", () => {
+      input_nam.classList.toggle("font-doi-1");
+});
+input_nu.addEventListener("focus", () => {
+      input_nu.classList.toggle("font-doi-2");
+});
 // Add sự kiện cho các Button:
 btn1.addEventListener("click", () => {
   let value = String(input.value);

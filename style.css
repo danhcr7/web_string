@@ -81,10 +81,31 @@ body {
 #form_phu_1 {
   justify-content: center;
   align-items: center;
-  border: 2px solid blue;
+  border: 2px solid red;
   flex: 2 1 0;
+  padding: 2%;
 }
-
+.ten-nam, .ten-nu {
+  width: 40%;
+  border: 1px solid #000;
+  border-radius: 3%;
+}
+.vien-doi-1 {
+    border: 4px dotted green;
+}
+.font-doi-1 {
+  color: red;
+  font-style: italic;
+  font-weight: 700;
+}
+.font-doi-2 {
+  color: rgb(238, 0, 255);
+  font-style: italic;
+  font-weight: 700;
+}
+.vien-doi-2 {
+    border: 4px dotted rgb(255, 0, 208);
+}
 @media screen and (max-width: 410px) {
   .container_1 {
     width: 70%;
